@@ -6,6 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		6AF5B0712F68FD4B00C65170 /* PathConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AF5B0702F68FD3A00C65170 /* PathConfiguration.swift */; };
+		6AF5B0732F68FD6100C65170 /* TurboNavigator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AF5B0722F68FD5900C65170 /* TurboNavigator.swift */; };
+		6AF5B0762F68FDA800C65170 /* SwipeCardComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AF5B0752F68FDA800C65170 /* SwipeCardComponent.swift */; };
+		6AF5B0772F68FDA800C65170 /* TurboWebViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AF5B0782F68FDA800C65170 /* TurboWebViewController.swift */; };
+		6AF5B0792F69BD2100C65170 /* Turbo in Frameworks */ = {isa = PBXBuildFile; productRef = 6AF5B0782F69BD2100C65170 /* Turbo */; };
+		6AF5B07B2F69BD2500C65170 /* Strada in Frameworks */ = {isa = PBXBuildFile; productRef = 6AF5B07A2F69BD2500C65170 /* Strada */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		6AF5B03B2F68F7C200C65170 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +36,10 @@
 		6AF5B0242F68F7C100C65170 /* AppIdeaSocialApp-iOS-HotwireNative.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AppIdeaSocialApp-iOS-HotwireNative.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		6AF5B03A2F68F7C200C65170 /* AppIdeaSocialApp-iOS-HotwireNativeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "AppIdeaSocialApp-iOS-HotwireNativeTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		6AF5B0442F68F7C200C65170 /* AppIdeaSocialApp-iOS-HotwireNativeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "AppIdeaSocialApp-iOS-HotwireNativeUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6AF5B0702F68FD3A00C65170 /* PathConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PathConfiguration.swift; sourceTree = "<group>"; };
+		6AF5B0722F68FD5900C65170 /* TurboNavigator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TurboNavigator.swift; sourceTree = "<group>"; };
+		6AF5B0752F68FDA800C65170 /* SwipeCardComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeCardComponent.swift; sourceTree = "<group>"; };
+		6AF5B0782F68FDA800C65170 /* TurboWebViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TurboWebViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -65,6 +78,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6AF5B0792F69BD2100C65170 /* Turbo in Frameworks */,
+				6AF5B07B2F69BD2500C65170 /* Strada in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -88,9 +103,13 @@
 		6AF5B01B2F68F7C000C65170 = {
 			isa = PBXGroup;
 			children = (
+				6AF5B0742F68FD9400C65170 /* BridgeComponents */,
+				6AF5B0722F68FD5900C65170 /* TurboNavigator.swift */,
+				6AF5B0702F68FD3A00C65170 /* PathConfiguration.swift */,
 				6AF5B0262F68F7C100C65170 /* AppIdeaSocialApp-iOS-HotwireNative */,
 				6AF5B03D2F68F7C200C65170 /* AppIdeaSocialApp-iOS-HotwireNativeTests */,
 				6AF5B0472F68F7C200C65170 /* AppIdeaSocialApp-iOS-HotwireNativeUITests */,
+				6AF5B0772F69BD2100C65170 /* Frameworks */,
 				6AF5B0252F68F7C100C65170 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -103,6 +122,21 @@
 				6AF5B0442F68F7C200C65170 /* AppIdeaSocialApp-iOS-HotwireNativeUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		6AF5B0742F68FD9400C65170 /* BridgeComponents */ = {
+			isa = PBXGroup;
+			children = (
+				6AF5B0752F68FDA800C65170 /* SwipeCardComponent.swift */,
+			);
+			path = BridgeComponents;
+			sourceTree = "<group>";
+		};
+		6AF5B0772F69BD2100C65170 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -125,6 +159,8 @@
 			);
 			name = "AppIdeaSocialApp-iOS-HotwireNative";
 			packageProductDependencies = (
+				6AF5B0782F69BD2100C65170 /* Turbo */,
+				6AF5B07A2F69BD2500C65170 /* Strada */,
 			);
 			productName = "AppIdeaSocialApp-iOS-HotwireNative";
 			productReference = 6AF5B0242F68F7C100C65170 /* AppIdeaSocialApp-iOS-HotwireNative.app */;
@@ -208,6 +244,10 @@
 			);
 			mainGroup = 6AF5B01B2F68F7C000C65170;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6AF5B0582F68F83B00C65170 /* XCRemoteSwiftPackageReference "turbo-ios" */,
+				6AF5B0592F68F85000C65170 /* XCRemoteSwiftPackageReference "strada-ios" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 6AF5B0252F68F7C100C65170 /* Products */;
 			projectDirPath = "";
@@ -249,6 +289,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6AF5B0712F68FD4B00C65170 /* PathConfiguration.swift in Sources */,
+				6AF5B0732F68FD6100C65170 /* TurboNavigator.swift in Sources */,
+				6AF5B0762F68FDA800C65170 /* SwipeCardComponent.swift in Sources */,
+				6AF5B0772F68FDA800C65170 /* TurboWebViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -591,6 +635,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6AF5B0582F68F83B00C65170 /* XCRemoteSwiftPackageReference "turbo-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/hotwired/turbo-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.1.0;
+			};
+		};
+		6AF5B0592F68F85000C65170 /* XCRemoteSwiftPackageReference "strada-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/hotwired/strada-ios";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6AF5B0782F69BD2100C65170 /* Turbo */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6AF5B0582F68F83B00C65170 /* XCRemoteSwiftPackageReference "turbo-ios" */;
+			productName = Turbo;
+		};
+		6AF5B07A2F69BD2500C65170 /* Strada */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6AF5B0592F68F85000C65170 /* XCRemoteSwiftPackageReference "strada-ios" */;
+			productName = Strada;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 6AF5B01C2F68F7C100C65170 /* Project object */;
 }
